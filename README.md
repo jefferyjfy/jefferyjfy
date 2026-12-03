@@ -31,6 +31,7 @@
 | 项目 | 简介 | 入口 |
 | :--- | :--- | :--- |
 | **[hot100-notes](https://github.com/jefferyjfy/hot100-notes)** | **HOT 100 算法精讲**：15 大核心算法专题 · 100 道经典例题 · 每题含思路推演表、无注释带行号 Python 代码与逐行作用拆解 | [在线阅读](https://jefferyjfy.github.io/hot100-notes/) · [232 页 PDF](https://jefferyjfy.github.io/hot100-notes/hot100.pdf) · [TeX 源码](https://jefferyjfy.github.io/hot100-notes/hot100-tex.zip) |
+| **[Guanwei（观微）](https://github.com/jefferyjfy/weiguan)** | **日志诊断与文档问答 Agent**。从 CI 日志中定位报错并引用行号，检索 PDF、Word 和 Markdown 文档并给出带出处的回答。 | [快速开始](https://github.com/jefferyjfy/weiguan#windows-快速开始) · [架构与接口](https://github.com/jefferyjfy/weiguan/blob/main/guanwei/interfaces/README.md) |
 
 ---
 
